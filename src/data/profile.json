@@ -205,7 +205,7 @@
                 {
                     "title": "AI-assisted engineering (Claude Code & Cursor)",
                     "events": [
-                        "Ship a new production feature roughly every day as the sole engineer (e.g. an AI resume review with scoring and follow-up Q&A), without trading off quality.",
+                        "Typically take a new feature from spec to production in one day as the sole engineer (e.g. an AI resume review with scoring and follow-up Q&A).",
                         "Built a shared instruction file and 20-skill library (Claude Code skills + Cursor rules) that standardizes spec-first design, safe migrations, and verification — a reusable workflow other engineers can adopt.",
                         "Every change passes an AI review for code quality, performance, and potential bugs, plus AI-run security audits with least-privilege data access and no exposure to secrets.",
                         "Automated quality gates on every commit: linting (oxlint), formatting, 435 unit-test files, Playwright E2E tests, and GitLab CI."
